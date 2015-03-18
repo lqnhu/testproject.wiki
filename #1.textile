@@ -1,0 +1,3 @@
+Needless to say, this directory will need a lot of disk space.
+By default, the Jenkins home directory will be called .jenkins, and will be placed in your home directory. For example, if you are running a machine under Windows 7, if your username is “john”, you would find the Jenkins home directory under C:\Users\john \.jenkins. Under Windows XP, it would be C:\Documents and Settings\John\.jenkins. On a Linux machine, it would most likely be under /home/john/.jenkins. And so on.
+
